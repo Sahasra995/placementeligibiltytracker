@@ -1,6 +1,6 @@
 public class Placement
 {
-    // Time O(n), Space O(1)
+   
     static int linearSearch(Student[] A, int key)
     {
         for (int i = 0; i < A.length; i++)
@@ -11,7 +11,7 @@ public class Placement
         return -1;
     }
 
-    // Time O(log n), Space O(1). A must be sorted
+   
     static int binarySearch(Student[] A, int key)
     {
         int L1 = 0;
@@ -29,7 +29,7 @@ public class Placement
         return -1;
     }
 
-    // Time O(n), Space O(n)
+   
     static int countEligible(Student[] A, int i)
     {
         if (i == A.length)
@@ -53,7 +53,7 @@ public class Placement
         return sumCGPA(A, 0) / A.length;
     }
 
-    // Time O(n), Space O(n)
+    
     static Student findHighestCGPA(Student[] A, int i)
     {
         if (i == A.length - 1)

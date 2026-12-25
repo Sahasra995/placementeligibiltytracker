@@ -1,6 +1,6 @@
 public class MergeSort
 {
-    // Time O(n log n), Space O(n)
+    
     static void mergeSort(Student[] A, int L1, int R1)
     {
         if (L1 < R1)
