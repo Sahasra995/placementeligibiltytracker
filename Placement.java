@@ -40,7 +40,7 @@ public class Placement
             return countEligible(A, i + 1);
     }
 
-    // Time O(n), Space O(n)
+    
     static double sumCGPA(Student[] A, int i)
     {
         if (i == A.length)
