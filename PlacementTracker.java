@@ -55,6 +55,8 @@ public class PlacementTracker
         System.out.println("\n--- Highest CGPA ---");
         System.out.print("Top Performer: ");
         Placement.findHighestCGPA(A, 0).displayData();
+
+        sc.close();
     }
 
     static void print(Student[] A)
